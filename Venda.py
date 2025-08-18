@@ -1,4 +1,4 @@
-DESCONTO_PADRAO = 0.1025
+DESCONTO_PADRAO = 0.15
 
 class Livro:
     def __init__(self, titulo: str, autor: str, preco: float, estoque: int):

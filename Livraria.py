@@ -16,7 +16,7 @@ class Livraria:
             raise ValueError("Estoque inválido. Use número inteiro (ex.: 10).")
         
      
-        livro = Livro(titulo, autor, preco, estoque)
+        livro = livro(titulo, autor, preco, estoque)
         self.livros.append(livro)
         return livro
 
@@ -28,7 +28,7 @@ class Livraria:
             linhas.append(f"[{i}] {livro}")
         return "\n".join(linhas)
 
-    def busca_livros_por_indice(self, indice_str: str) -> "Livro":
+    def busca_livros_por_indice(self, indice_str: str) -> "livro":
         try:
             idx = int(indice_str)
         except ValueError:
